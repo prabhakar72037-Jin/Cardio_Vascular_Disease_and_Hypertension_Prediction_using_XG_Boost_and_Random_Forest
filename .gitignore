@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models - keep folder structure but ignore model files
+models/*.pkl
+models/*.joblib
+best_models/*.pkl
+best_models/*.joblib
+!models/.gitkeep
+!best_models/.gitkeep
+
+# Outputs - keep folder structure but ignore generated files
+outputs/plots/eda/*
+outputs/plots/outliers/*
+outputs/plots/shap/*
+outputs/reports/*
+!outputs/plots/eda/.gitkeep
+!outputs/plots/outliers/.gitkeep
+!outputs/plots/shap/.gitkeep
+!outputs/reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Data (optional - uncomment if you don't want to track the dataset)
+# data/*.csv
